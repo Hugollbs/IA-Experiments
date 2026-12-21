@@ -1,0 +1,22 @@
+[project]
+name = "ia-parcours"
+version = "0.1.0"
+description = "Projet d'apprentissage de manipulation de l'IA "
+readme = "README.md"
+authors = [
+    { name = "Hugollbs", email = "146560139+Hugollbs@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.6.7",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+ia-parcours = "ia_parcours:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
