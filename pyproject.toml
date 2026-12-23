@@ -1,7 +1,7 @@
 [project]
 name = "ia-parcours"
 version = "0.1.0"
-description = "Projet d'apprentissage de manipulation de l'IA "
+description = "Small machine learning experiments with PyTorch"
 readme = "README.md"
 authors = [
     { name = "Hugollbs", email = "146560139+Hugollbs@users.noreply.github.com" }
